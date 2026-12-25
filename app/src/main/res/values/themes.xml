@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.VoltWise" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF101413</item>
+        <item name="android:statusBarColor">#FF101413</item>
+        <item name="android:navigationBarColor">#FF101413</item>
+    </style>
+</resources>
